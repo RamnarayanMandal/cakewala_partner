@@ -13,22 +13,27 @@ Cake Wala Partner is the mobile workspace for bakery owners and their staff on t
 
 ## Download the Android app
 
-Get the latest Cake Wala Partner APK from the repository's GitHub Releases page.
+Get the latest Cake Wala Partner APK from the Releases page. The link below
+always opens the newest version.
 
-[**Download the latest APK**](https://github.com/OWNER/REPOSITORY/releases/latest)
+[![Download APK](https://img.shields.io/github/v/release/RamnarayanMandal/cakewala_partner?label=Download%20APK&color=B00020&style=for-the-badge)](https://github.com/RamnarayanMandal/cakewala_partner/releases/latest)
 
-> Repository maintainer: Replace `OWNER/REPOSITORY` in the link above with this repository's GitHub owner and repository name. Publish each APK under **Releases** so this link always points to the latest release.
+You can also use the plain link:
+[Download the latest APK](https://github.com/RamnarayanMandal/cakewala_partner/releases/latest)
 
 ### Install the APK
 
 1. Open the latest release using the download link above.
-2. Download the `.apk` file to your Android device.
+2. Under **Assets**, download the `.apk` file to your Android device.
 3. Open the downloaded APK.
 4. If Android asks, allow installation from that source in your device settings.
 5. Return to the installer and complete installation.
 6. Open **Cake Wala Partner** and sign in or follow the shop registration process.
 
-Only install APK files published through the official Cakewala repository's Releases page.
+The file is large (about 111 MB), so download it on Wi-Fi.
+Only install APK files published through the official Releases page of this
+repository. Each release page shows a SHA-256 checksum next to the APK, so you
+can verify the file if you want.
 
 ---
 
